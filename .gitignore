@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+
+# Env/Secrets
+.env
+.env.*
+*.env
+
+# Tools & Caches
+.idea/
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.log
